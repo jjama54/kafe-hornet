@@ -184,7 +184,7 @@ main {
 }
 
 .menu-title {
-  font-size: 18x;
+  font-size: 18px;
 }
 
 .menu-description {
@@ -269,6 +269,11 @@ main {
   font-size: 16px;
 }
 
+.confirmation {
+  background-color: #5e7f5a;
+  display: none;
+}
+
 /* Bottom Bar Styling*/
 
 footer {
@@ -290,4 +295,47 @@ footer {
 
 .footer-content div {
   flex: 1;
+}
+
+@media (max-width: 700px) {
+  .top-bar {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .start-content {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .start-img {
+    width: 100%;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .card-content {
+    width: 100%;
+  }
+
+  .booking-content {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .boka-info {
+    max-height: none;
+  }
+
+  .menu-filter {
+    flex-wrap: wrap;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 16px;
+    padding: 0px 24px;
+  }
 }
