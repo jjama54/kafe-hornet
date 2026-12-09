@@ -1,0 +1,105 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>booking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="top-bar">
+        <span class="header-titel"> Kafé Hörnet </span>
+        <nav>
+          <a href="index.html" class="links"> Start </a>
+          <a href="menu.html" class="links"> Meny </a>
+          <a href="booking.html" class="links active"> Boka bord </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="booking-content">
+        <div class="boka">
+          <h1>Boka bord</h1>
+          <span>
+            Fyll i formuläret så bekräftar vi via e-post inom en timme under
+            öppettid. Sällskap över 8 personer: ring oss</span
+          >
+          <form class="booking-form">
+            <div class="form-field">
+              <label for="namn" class="field-label">Namn</label>
+              <input type="text" id="namn" name="namn" required />
+            </div>
+            <div class="form-field">
+              <label for="epost" class="field-label">E-post</label>
+              <input type="text" id="epost" name="epost" required />
+            </div>
+
+            <div class="form-field">
+              <label for="datum" class="field-label">Datum</label>
+              <input type="date" id="datum" name="datum" required />
+            </div>
+
+            <div class="form-field">
+              <label for="tid" class="field-label">Tid</label>
+              <select id="tid" name="tid" required>
+                <option value="">Välj tid</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="amount" class="field-label">Antal personer</label>
+              <input type="text" id="amount" name="amount" />
+            </div>
+
+            <div class="message-box">
+              <label for="meddelande" class="field-label"
+                >Meddelande (friviligt)</label
+              >
+              <input type="text" id="meddelande" name="meddelande" />
+            </div>
+
+            <button type="submit" class="button">Skicka bokning</button>
+          </form>
+        </div>
+        <div class="boka-info">
+          <h3>Bra att veta</h3>
+          <ul>
+            <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+            <li>Vi har barnstolar och plats för barnvagn.</li>
+            <li>Hundar är välkomna på uteserveringen.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div>
+          <h3>Hitta hit!</h3>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Marietorgets tunnelbana</p>
+        </div>
+        <div>
+          <h3>Öppettider</h3>
+          <p>Måndag-Fredag 07.30 - 20.00</p>
+          <p>Lördag-Söndag 09.00 - 18.00</p>
+        </div>
+        <div>
+          <h3>Kontakt</h3>
+          <p>kafeHornet@espresso.com</p>
+          <p>08-542 456 32</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
